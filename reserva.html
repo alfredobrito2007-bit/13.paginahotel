@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    
+    <h1 style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">Haga su reserva</h1>
+    <form action="/procesareserva.php" method="get">
+    <fieldset> <legend>Datos personales</legend>
+    <p>
+    <label for="Nombre">Nombre: </label><input name="Nombre" type="text" maxlength="100" size="20" id="Nombre" >
+    </p>
+    <p>
+    <label for="Apellidos">Apellidos: </label><input type="text" name="Apellidos" id="Apellidos" size="35">
+    </p>
+    <label for="DNI">DNI: </label><input type="text" name="DNI" id="DNI" maxlength="10" placeholder="DNI con letra">
+    <p>
+    </fieldset>
+<p>
+
+</p>
+    <fieldset> <legend>Datos de su estancia</legend>
+    Habitacion: <input type="radio" name="Habitacion" value="individual" checked> individual <input type="radio" name="Habitacion" value="doble" > Doble
+    <input type="radio" name="Habitacion" value="Triple" > Triple
+</p>
+<p>
+    Numero de personas: <select name="numero de personas">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    </select>
+</p>
+<p>
+    <input type="checkbox" name="llava mascotas"> Llevo mascotas
+</p>
+    <p>
+    Fecha de llegada: <input type="date" name="fecha_llegada">
+    </p>
+    <p>
+    Hora de llegada: 
+        <input type="time">
+    </p>
+    </fieldset>
+    <input type="submit" value="Enviar datos">
+<input type="reset" value="Reiniciar formulario">
+</form>
+<p>    
+<a href="index.html">Volver</a>
+</p>
+</body>
+</html>
